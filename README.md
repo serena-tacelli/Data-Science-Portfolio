@@ -7,6 +7,8 @@ This is my data science portfolio.
 
 **Simmons University (Expected Graduation Year 2029)**
 
+## Data Science Projects
+
 [Project 1](https://serena-tacelli.github.io/Data-Science-Portfolio/projects/Project1.html)
 
 [Project 2](https://serena-tacelli.github.io/Data-Science-Portfolio/projects/Project2.html)
